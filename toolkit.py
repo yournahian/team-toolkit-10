@@ -13,7 +13,13 @@ def unit_converter():
     print(f"{km} KM = {miles:.2f} Miles")
 
 def gpa_calculator():
-    pass
+    print("\n--- GPA Calculator ---")
+    n = int(input("How many courses? "))
+    total_points = 0
+    for i in range(n):
+        gp = float(input(f"Enter grade point for course {i+1} (out of 4.0): "))
+        total_points += gp
+    print(f"Your GPA is: {total_points / n:.2f}")
 
 def todo_list():
     pass
