@@ -1,0 +1,30 @@
+def calculator():
+    pass
+
+def unit_converter():
+    pass
+
+def gpa_calculator():
+    pass
+
+def todo_list():
+    pass
+
+def main():
+    while True:
+        print("\n=== TEAM TOOLKIT ===")
+        print("1. Calculator (Nahin)")
+        print("2. Unit Converter (Nahin)")
+        print("3. GPA Calculator (Arini)")
+        print("4. To-Do List (Arini)")
+        print("5. Exit")
+        choice = input("Select an option (1-5): ")
+        if choice == '1': calculator()
+        elif choice == '2': unit_converter()
+        elif choice == '3': gpa_calculator()
+        elif choice == '4': todo_list()
+        elif choice == '5': break
+        else: print("Invalid choice!")
+
+if __name__ == "__main__":
+    main()
