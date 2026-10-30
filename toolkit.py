@@ -1,5 +1,10 @@
 def calculator():
-    pass
+    print("\n--- Basic Calculator ---")
+    a = float(input("Enter first number: "))
+    b = float(input("Enter second number: "))
+    # Deliberate mistake for review: using minus instead of plus
+    print(f"Addition result: {a + b}")
+    print(f"Multiplication result: {a * b}")
 
 def unit_converter():
     pass
