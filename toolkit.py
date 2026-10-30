@@ -7,7 +7,10 @@ def calculator():
     print(f"Multiplication result: {a * b}")
 
 def unit_converter():
-    pass
+    print("\n--- KM to Miles Converter ---")
+    km = float(input("Enter distance in Kilometers: "))
+    miles = km * 0.621371
+    print(f"{km} KM = {miles:.2f} Miles")
 
 def gpa_calculator():
     pass
