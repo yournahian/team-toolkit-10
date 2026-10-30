@@ -21,8 +21,14 @@ def gpa_calculator():
         total_points += gp
     print(f"Your GPA is: {total_points / n:.2f}")
 
+   tasks = []
 def todo_list():
-    pass
+    print("\n--- Simple To-Do List ---")
+    task = input("Enter a new task to add: ")
+    tasks.append(task)
+    print("Current Tasks:")
+    for idx, t in enumerate(tasks, 1):
+        print(f"{idx}. {t}")
 
 def main():
     while True:
