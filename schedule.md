@@ -1,1 +1,1 @@
-Team Meeting Time: Sunday at 5:00 PM
+Team Meeting Time: Sunday at 4:00 PM (Campus) 
