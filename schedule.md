@@ -1,1 +1,1 @@
-Team Meeting Time: Saturday at 8:00 PM (Online)
+Team Meeting Time: Saturday 8:00 PM (Online) & Sunday 4:00 PM (Campus)
