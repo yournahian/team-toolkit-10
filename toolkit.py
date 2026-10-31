@@ -29,8 +29,7 @@ def todo_list():
     print("Current Tasks:")
     for idx, t in enumerate(tasks, 1):
         print(f"{idx}. {t}")
-
-def main():
+ def main():
     while True:
         print("\n=== TEAM TOOLKIT ===")
         print("1. Calculator (Nahin)")
@@ -48,3 +47,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+print(10 / 0)
