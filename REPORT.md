@@ -11,7 +11,7 @@ Team Meeting Time: Sunday at 4:00 PM (Campus)
 Team Meeting Time: Saturday at 8:00 PM (Online)
 >>>>>>> origin/main
 ```
-###How we resolved it:
+### How we resolved it:
 First, conflict/nahin-schedule was reviewed and merged into main.
 
 Next, on the second branch, we fetched and merged origin/main into our working branch (git fetch origin and git merge origin/main), which triggered the conflict in schedule.md.
